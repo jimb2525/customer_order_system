@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1690effd83a8fe10c937cae0deaad358" extends="task" label="Customer Order Issue" max_length="40" name="x_snc_snow_custo_0_customer_order_issue" type="collection">
+        <element label="Customer" max_length="32" name="customer" reference="x_snc_snow_custo_0_snow_customer" type="reference"/>
+        <element label="Supplier Name" max_length="32" name="supplier_name" reference="x_snc_snow_custo_0_df_supplier" type="reference"/>
+        <element label="Customer Issue" max_length="100" name="customer_issue" type="string"/>
+        <element label="Customer Order" max_length="38" name="customer_order" reference="sn_ext_conn_admin_df_dft_orders" type="reference"/>
+    </element>
+</database>

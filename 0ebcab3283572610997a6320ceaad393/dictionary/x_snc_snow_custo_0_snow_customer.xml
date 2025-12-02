@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="50c5b3be83572610997a6320ceaad3e0" label="Snow Customer" max_length="40" name="x_snc_snow_custo_0_snow_customer" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="C_MKTSEGMENT" max_length="40" name="c_mktsegment" type="string"/>
+        <element label="Order" max_length="32" name="order" reference="sn_ext_conn_admin_df_dft_orders" type="reference"/>
+        <element label="C_NATIONKEY" max_length="40" name="c_nationkey" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="C_COMMENT" max_length="116" name="c_comment" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="C_PHONE" max_length="40" name="c_phone" type="string"/>
+        <element label="C_ACCTBAL" max_length="38" name="c_acctbal" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="C_ADDRESS" max_length="40" name="c_address" type="string"/>
+        <element label="C_CUSTKEY" max_length="40" name="c_custkey" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="C_NAME" max_length="40" name="c_name" type="string"/>
+        <index name="index">
+            <element name="order"/>
+        </index>
+    </element>
+</database>

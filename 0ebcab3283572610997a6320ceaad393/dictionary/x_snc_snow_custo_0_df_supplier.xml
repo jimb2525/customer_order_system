@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="no_system_fields=true" db_object_id="b980a93983e9ba90997a6320ceaad38d" label="Supplier" max_length="40" name="x_snc_snow_custo_0_df_supplier" read_only="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" display="true" label="S name" max_length="40" name="u_s_name" primary="true" type="string"/>
+        <element label="S nationkey" max_length="38" name="u_s_nationkey" type="decimal"/>
+        <element label="S acctbal" max_length="53" name="u_s_acctbal" type="float"/>
+        <element attributes="edge_encryption_enabled=true" label="S phone" max_length="40" name="u_s_phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="S address" max_length="40" name="u_s_address" type="string"/>
+        <element label="S suppkey" max_length="38" name="u_s_suppkey" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="S comment" max_length="101" name="u_s_comment" type="string"/>
+    </element>
+</database>

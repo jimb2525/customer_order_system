@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile">
+    <ais_search_profile action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <creator_source/>
+        <description>This is default AI Search profile for JAB15 SNOW Customer Order System</description>
+        <exclude_from_evaluation>false</exclude_from_evaluation>
+        <genius_result_assembly/>
+        <label>jab15-snow-customer-order-system Search Profile</label>
+        <name>x_snc_snow_custo_0_qfsruiuz_search_profile</name>
+        <publish_id>0ce281c2-17f5-48e4-a1ca-8e6c603b7d37</publish_id>
+        <qna_model_id>bert-qa-model-1.1.6</qna_model_id>
+        <state>PUBLISHED</state>
+        <sys_class_name>ais_search_profile</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 17:34:39</sys_created_on>
+        <sys_id>3b241001b4a8f61087131686e5342120</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>jab15-snow-customer-order-system Search Profile</sys_name>
+        <sys_package display_value="SNOW Customer Order System" source="x_snc_snow_custo_0">0ebcab3283572610997a6320ceaad393</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SNOW Customer Order System">0ebcab3283572610997a6320ceaad393</sys_scope>
+        <sys_update_name>ais_search_profile_3b241001b4a8f61087131686e5342120</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-10-10 18:23:15</sys_updated_on>
+    </ais_search_profile>
+</record_update>

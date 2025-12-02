@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="sn_ext_conn_admin_df_dft_orders" version="2" view="workspace-jab15-snow-customer-order-system-0">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_clerk</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>b934d00183a8f610997a6320ceaad33c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_comment</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>bd34d00183a8f610997a6320ceaad33c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_custkey</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>b134d00183a8f610997a6320ceaad33d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_orderdate</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>b534d00183a8f610997a6320ceaad33d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_orderkey</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>b934d00183a8f610997a6320ceaad33d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_orderpriority</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>bd34d00183a8f610997a6320ceaad33d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_orderstatus</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>b134d00183a8f610997a6320ceaad33e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_shippriority</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>b534d00183a8f610997a6320ceaad33e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>u_o_totalprice</element>
+            <list_id display_value="sn_ext_conn_admin_df_dft_orders" element="NULL" name="sn_ext_conn_admin_df_dft_orders" parent="NULL" relationship="NULL" sys_domain="global" view="b72410019ea8f6100d4a229c684e6c18">fd34d00183a8f610997a6320ceaad33b</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_id>b934d00183a8f610997a6320ceaad33e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>sn_ext_conn_admin_df_dft_orders</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-10 17:34:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fd34d00183a8f610997a6320ceaad33b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sn_ext_conn_admin_df_dft_orders</sys_name>
+            <sys_package display_value="SNOW Customer Order System" source="x_snc_snow_custo_0">0ebcab3283572610997a6320ceaad393</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SNOW Customer Order System">0ebcab3283572610997a6320ceaad393</sys_scope>
+            <sys_update_name>sys_ui_list_sn_ext_conn_admin_df_dft_orders_workspace-jab15-snow-customer-order-system-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-10 17:34:46</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace JAB15 SNOW Customer Order System 0" name="workspace-jab15-snow-customer-order-system-0">b72410019ea8f6100d4a229c684e6c18</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

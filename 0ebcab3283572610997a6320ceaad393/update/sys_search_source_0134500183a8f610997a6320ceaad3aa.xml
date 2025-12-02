@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_source">
+    <sys_search_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="sn_ext_conn_admin_df_dft_orders">active=true</condition>
+        <group/>
+        <name>JAB15 SNOW Customer Order System - sn_ext_conn_adm</name>
+        <roles/>
+        <source_table>sn_ext_conn_admin_df_dft_orders</source_table>
+        <sys_class_name>sys_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 17:34:43</sys_created_on>
+        <sys_id>0134500183a8f610997a6320ceaad3aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>JAB15 SNOW Customer Order System - sn_ext_conn_adm</sys_name>
+        <sys_package display_value="SNOW Customer Order System" source="x_snc_snow_custo_0">0ebcab3283572610997a6320ceaad393</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SNOW Customer Order System">0ebcab3283572610997a6320ceaad393</sys_scope>
+        <sys_update_name>sys_search_source_0134500183a8f610997a6320ceaad3aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 17:34:43</sys_updated_on>
+    </sys_search_source>
+</record_update>

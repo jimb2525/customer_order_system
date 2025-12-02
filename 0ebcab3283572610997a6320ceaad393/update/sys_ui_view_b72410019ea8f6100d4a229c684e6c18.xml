@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>workspace-jab15-snow-customer-order-system-0</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 17:34:40</sys_created_on>
+        <sys_id>b72410019ea8f6100d4a229c684e6c18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace JAB15 SNOW Customer Order System 0</sys_name>
+        <sys_package display_value="SNOW Customer Order System" source="x_snc_snow_custo_0">0ebcab3283572610997a6320ceaad393</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SNOW Customer Order System">0ebcab3283572610997a6320ceaad393</sys_scope>
+        <sys_update_name>sys_ui_view_b72410019ea8f6100d4a229c684e6c18</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 17:34:40</sys_updated_on>
+        <title>Workspace JAB15 SNOW Customer Order System 0</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

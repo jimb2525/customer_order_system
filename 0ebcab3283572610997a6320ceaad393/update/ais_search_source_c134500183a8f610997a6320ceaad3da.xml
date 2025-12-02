@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_source">
+    <ais_search_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition/>
+        <datasource display_value="">x_snc_snow_custo_0_snow_customer</datasource>
+        <has_dynamic_filters>false</has_dynamic_filters>
+        <name>Snow Customer</name>
+        <sys_class_name>ais_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-10 17:34:44</sys_created_on>
+        <sys_id>c134500183a8f610997a6320ceaad3da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Snow Customer</sys_name>
+        <sys_package display_value="SNOW Customer Order System" source="x_snc_snow_custo_0">0ebcab3283572610997a6320ceaad393</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SNOW Customer Order System">0ebcab3283572610997a6320ceaad393</sys_scope>
+        <sys_update_name>ais_search_source_c134500183a8f610997a6320ceaad3da</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-10 17:34:44</sys_updated_on>
+    </ais_search_source>
+</record_update>
